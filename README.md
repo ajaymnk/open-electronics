@@ -80,6 +80,7 @@ Great Resources for Electronics Enthusiasts and Hardware Hackers
   - [KiCad](http://kicad.org/)
   - [Salitronic Gerber Analyzer](https://salitronic.com/gerber_analyzer) - Free in-browser Gerber, ODB++ and IPC-2581 viewer with DRC, layer diff and pick-and-place. No install or sign-up.
   - [SnapEDA](https://www.snapeda.com/) - Download free symbols & footprints for millions of electronic components
+  - [Tovior PCB Impedance Calculator](https://tovior.com/resources/impedance-calculator/) - Free browser-based early estimates of PCB impedance and via stub resonance.
 
 ## Video Tutorials and Courses
 
