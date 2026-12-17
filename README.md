@@ -78,6 +78,7 @@ Great Resources for Electronics Enthusiasts and Hardware Hackers
   - [EasyEDA](https://easyeda.com/)
   - [Fritzing](http://fritzing.org/home/)
   - [KiCad](http://kicad.org/)
+  - [Knit](https://knitpcb.com/en/) - AI agent that places parts and routes traces in Altium Designer and Cadence Allegro. Commercial Windows client, one free trial account per company on request.
   - [Salitronic Gerber Analyzer](https://salitronic.com/gerber_analyzer) - Free in-browser Gerber, ODB++ and IPC-2581 viewer with DRC, layer diff and pick-and-place. No install or sign-up.
   - [SnapEDA](https://www.snapeda.com/) - Download free symbols & footprints for millions of electronic components
   - [Tovior PCB Impedance Calculator](https://tovior.com/resources/impedance-calculator/) - Free browser-based early estimates of PCB impedance and via stub resonance.
