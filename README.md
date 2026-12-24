@@ -114,6 +114,7 @@ Great Resources for Electronics Enthusiasts and Hardware Hackers
 - [Freeduino](http://www.freeduino.org/) - The World Famous Index of Arduino & Freeduino Knowledge
 - [Gadgetronicx](http://www.gadgetronicx.com) - Gadgetronicx is an educational website based on Electronics and Embedded Systems.
 - [Hackerspaces](https://wiki.hackerspaces.org/Hackerspaces) - Find Hackerspaces around you.
+- [Haiba Kickstarter Shipping Calculator](https://hbgsc.com/en/guides/kickstarter-us-fulfillment/#cost-calculator) - Compare shipping hardware kits from China directly to US backers with shipping in bulk to a US warehouse.
 - [Makezine](http://makezine.com/) - DIY Projects and Ideas for Makers.
 - [maxEmbedded](http://maxembedded.com) - Guide to robotics, embedded systems and computer vision.
 - [MicroDigitalEd](http://www.microdigitaled.com/) - All about Microcontrollers and Microprocessors.
