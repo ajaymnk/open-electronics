@@ -114,6 +114,7 @@ Great Resources for Electronics Enthusiasts and Hardware Hackers
 - [Freeduino](http://www.freeduino.org/) - The World Famous Index of Arduino & Freeduino Knowledge
 - [Gadgetronicx](http://www.gadgetronicx.com) - Gadgetronicx is an educational website based on Electronics and Embedded Systems.
 - [Hackerspaces](https://wiki.hackerspaces.org/Hackerspaces) - Find Hackerspaces around you.
+- [itwalks](https://abdumutalipabay0.github.io/itwalks/) - Free plans for a robot dog to 3D-print and wire yourself, with twelve hobby servos and an ESP32: print files, shopping list, picture guide and program.
 - [Makezine](http://makezine.com/) - DIY Projects and Ideas for Makers.
 - [maxEmbedded](http://maxembedded.com) - Guide to robotics, embedded systems and computer vision.
 - [MicroDigitalEd](http://www.microdigitaled.com/) - All about Microcontrollers and Microprocessors.
